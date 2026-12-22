@@ -5,23 +5,23 @@ class Crosstalk < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/GoodOlClint/CrossTalk/releases/download/v0.3.0/crosstalk-v0.3.0-macos-universal.zip"
-      sha256 "080f6310d5c668987a2e1e6030dc8836e6e55b15f5a1640684c768e4f275374b"
+      url "https://github.com/GoodOlClint/CrossTalk/releases/download/v0.4.0/crosstalk-v0.4.0-macos-universal.zip"
+      sha256 "5668c04768e21fef66337409926bb65c956be5866ba3f9f11b603eb80221c3d6"
     end
     on_intel do
-      url "https://github.com/GoodOlClint/CrossTalk/releases/download/v0.3.0/crosstalk-v0.3.0-macos-universal.zip"
-      sha256 "080f6310d5c668987a2e1e6030dc8836e6e55b15f5a1640684c768e4f275374b"
+      url "https://github.com/GoodOlClint/CrossTalk/releases/download/v0.4.0/crosstalk-v0.4.0-macos-universal.zip"
+      sha256 "5668c04768e21fef66337409926bb65c956be5866ba3f9f11b603eb80221c3d6"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/GoodOlClint/CrossTalk/releases/download/v0.3.0/crosstalk-v0.3.0-linux-amd64.tar.gz"
-      sha256 "4235b939feb1835d87e1312794a1c5d0e3e7f56ece96e4a99b17d9d57c10ca89"
+      url "https://github.com/GoodOlClint/CrossTalk/releases/download/v0.4.0/crosstalk-v0.4.0-linux-amd64.tar.gz"
+      sha256 "110928700b1b11659d2d1ac3aa370260aa42757f7a7f37f5f65e6eeec3ae47c2"
     end
     on_arm do
-      url "https://github.com/GoodOlClint/CrossTalk/releases/download/v0.3.0/crosstalk-v0.3.0-linux-arm64.tar.gz"
-      sha256 "912fdb203f888f32e1610f5cec4086b3b27de867ccaec21c2c4ae8ef2214330d"
+      url "https://github.com/GoodOlClint/CrossTalk/releases/download/v0.4.0/crosstalk-v0.4.0-linux-arm64.tar.gz"
+      sha256 "ab43e588bc5ad3ccfd25c7262d1e8e8fe8f796a933a867668cca2e8ce43f414f"
     end
   end
 
